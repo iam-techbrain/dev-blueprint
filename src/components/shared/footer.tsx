@@ -86,7 +86,9 @@ export function Footer() {
 
         <div className="mt-8 flex flex-col items-center justify-between gap-2 border-t pt-6 text-xs text-muted-foreground sm:flex-row">
           <p>&copy; {new Date().getFullYear()} Dev-Blueprint. All rights reserved.</p>
-          <p>Clean Architecture Reference for Modern Engineering</p>
+          <p>
+            Developed by <span className="font-semibold text-foreground">The Code Brains</span>
+          </p>
         </div>
       </div>
     </footer>
