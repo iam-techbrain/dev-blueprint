@@ -33,7 +33,7 @@ export function Footer() {
                 <Layers className="size-4" />
               </span>
               <span className="text-sm font-bold tracking-tight sm:text-base">
-                Dev-Blueprint
+                Dev-Stack
               </span>
             </button>
             <p className="max-w-sm text-xs leading-relaxed text-muted-foreground sm:text-sm">
@@ -85,7 +85,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 flex flex-col items-center justify-between gap-2 border-t pt-6 text-xs text-muted-foreground sm:flex-row">
-          <p>&copy; {new Date().getFullYear()} Dev-Blueprint. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Dev-Stack. All rights reserved.</p>
           <p>
             Developed by <span className="font-semibold text-foreground">The Code Brains</span>
           </p>

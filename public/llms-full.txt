@@ -1,5 +1,6 @@
-# Dev-Blueprint — Full AI & Cursor Reference
+# DevStack — Full AI & Cursor Reference
 
+Website: https://devstack.thecodebrains.com
 Developed by Digi Ritual.
 Use this document as a reference in Cursor (`@Docs`), ChatGPT, Claude, or Perplexity to scaffold clean, production-ready applications following universal folder structures and shadcn/ui best practices.
 

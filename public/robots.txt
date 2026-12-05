@@ -18,6 +18,6 @@ User-agent: Google-Extended
 Allow: /
 
 # AI-readable documentation endpoints
-# /llms.txt
-# /llms-full.txt
-Sitemap: /sitemap.xml
+# https://devstack.thecodebrains.com/llms.txt
+# https://devstack.thecodebrains.com/llms-full.txt
+Sitemap: https://devstack.thecodebrains.com/sitemap.xml

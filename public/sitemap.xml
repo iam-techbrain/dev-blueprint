@@ -1,36 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Replace https://thecodebrains.com with your deployed production domain -->
   <url>
-    <loc>https://thecodebrains.com/react</loc>
+    <loc>https://devstack.thecodebrains.com/react</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://thecodebrains.com/next</loc>
+    <loc>https://devstack.thecodebrains.com/next</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://thecodebrains.com/express</loc>
+    <loc>https://devstack.thecodebrains.com/express</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thecodebrains.com/fastapi</loc>
+    <loc>https://devstack.thecodebrains.com/fastapi</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thecodebrains.com/laravel</loc>
+    <loc>https://devstack.thecodebrains.com/laravel</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thecodebrains.com/springboot</loc>
+    <loc>https://devstack.thecodebrains.com/springboot</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thecodebrains.com/flutter</loc>
+    <loc>https://devstack.thecodebrains.com/flutter</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thecodebrains.com/llms.txt</loc>
+    <loc>https://devstack.thecodebrains.com/llms.txt</loc>
     <priority>0.8</priority>
   </url>
 </urlset>

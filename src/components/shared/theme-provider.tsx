@@ -12,7 +12,7 @@ const ThemeContext = React.createContext<ThemeContextValue | undefined>(
   undefined
 );
 
-const STORAGE_KEY = "devblueprint-theme-v2";
+const STORAGE_KEY = "devstack-theme";
 
 export function ThemeProvider({
   children,

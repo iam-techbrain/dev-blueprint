@@ -98,7 +98,7 @@ export function ArchitectureDocsShell() {
                 <SheetHeader className="border-b px-4 py-3.5">
                   <SheetTitle className="flex items-center gap-2 text-sm font-semibold">
                     <Layers className="size-4" />
-                    DevBlueprint
+                    Dev-Stack
                   </SheetTitle>
                 </SheetHeader>
                 <ScrollArea className="flex-1 p-3">
@@ -116,7 +116,7 @@ export function ArchitectureDocsShell() {
                 <Layers className="size-4" />
               </span>
               <span className="text-sm font-bold tracking-tight sm:text-base">
-                Dev-Blueprint
+                Dev-Stack
               </span>
             </button>
           </div>
