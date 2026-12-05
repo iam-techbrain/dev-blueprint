@@ -128,4 +128,10 @@
     @apply font-sans scroll-smooth;
     scroll-padding-top: 5rem;
     }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  a[href] {
+    cursor: pointer;
+    }
 }

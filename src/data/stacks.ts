@@ -5,6 +5,7 @@ export const ARCHITECTURE_SECTIONS: Record<StackId, ArchitectureSection> = {
     id: "react",
     path: "/react",
     label: "React",
+    kind: "Library",
     title: "React (Frontend Universal Structure)",
     badge: "Frontend",
     badgeClass:
@@ -309,6 +310,7 @@ Design rules:
     id: "express",
     path: "/express",
     label: "Express",
+    kind: "Framework",
     title: "Express.js (Backend Universal Structure)",
     badge: "Backend",
     badgeClass:
@@ -457,6 +459,7 @@ Strict rules:
     id: "next",
     path: "/next",
     label: "Next.js",
+    kind: "Framework",
     title: "Next.js (Frontend Universal Structure)",
     badge: "Fullstack",
     badgeClass:
@@ -742,8 +745,9 @@ Requirements:
     id: "fastapi",
     path: "/fastapi",
     label: "FastAPI",
+    kind: "Framework",
     title: "FastAPI (Backend Universal Structure)",
-    badge: "Python",
+    badge: "Backend",
     badgeClass:
       "border-teal-500/30 bg-teal-500/10 text-teal-700 dark:text-teal-400",
     accentGradient:
@@ -887,8 +891,9 @@ Rules:
     id: "laravel",
     path: "/laravel",
     label: "Laravel",
+    kind: "Framework",
     title: "Laravel (Backend Universal Structure)",
-    badge: "PHP",
+    badge: "Backend",
     badgeClass:
       "border-rose-500/30 bg-rose-500/10 text-rose-700 dark:text-rose-400",
     accentGradient:
@@ -1042,8 +1047,9 @@ Keep controllers thin, avoid raw SQL where Eloquent fits, and include database m
     id: "springboot",
     path: "/springboot",
     label: "Spring Boot",
+    kind: "Framework",
     title: "Spring Boot (Backend Universal Structure)",
-    badge: "Java",
+    badge: "Backend",
     badgeClass:
       "border-green-500/30 bg-green-500/10 text-green-700 dark:text-green-400",
     accentGradient:
@@ -1173,6 +1179,7 @@ Never expose JPA entities directly in controllers. Return clean standardized JSO
     id: "flutter",
     path: "/flutter",
     label: "Flutter",
+    kind: "UI Toolkit",
     title: "Flutter (Mobile Universal Structure)",
     badge: "Mobile",
     badgeClass:

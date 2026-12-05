@@ -35,10 +35,67 @@ export interface CursorPromptConfig {
   prompt: string;
 }
 
+export type StackKind = "Library" | "Framework" | "UI Toolkit";
+
+export interface KnowledgeMilestone {
+  year: string;
+  event: string;
+}
+
+export interface CoreConcept {
+  title: string;
+  summary: string;
+  analogy: string;
+}
+
+export interface CodeExample {
+  title: string;
+  filename: string;
+  code: string;
+  explanation: string;
+}
+
+export interface EcosystemItem {
+  name: string;
+  role: string;
+}
+
+export interface CommonMistake {
+  mistake: string;
+  fix: string;
+}
+
+export interface InterviewQA {
+  question: string;
+  answer: string;
+}
+
+export interface StackKnowledge {
+  createdBy: string;
+  firstReleased: string;
+  language: string;
+  usedBy: string[];
+  originTitle: string;
+  originStory: string;
+  problemBefore: string;
+  howItSolved: string;
+  coreConcepts: CoreConcept[];
+  realWorldExampleTitle: string;
+  realWorldExample: string;
+  codeExample: CodeExample;
+  ecosystem: EcosystemItem[];
+  commonMistakes: CommonMistake[];
+  milestones: KnowledgeMilestone[];
+  whenToUse: string[];
+  whenNotToUse: string[];
+  interviewQA: InterviewQA[];
+}
+
 export interface ArchitectureSection {
   id: StackId;
   path: string;
   label: string;
+  kind: StackKind;
   title: string;
   badge: string;
   badgeClass: string;
