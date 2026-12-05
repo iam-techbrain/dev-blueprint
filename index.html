@@ -4,7 +4,153 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Dev-Blueprint — Universal Architecture &amp; Cursor Prompts</title>
+    <link rel="alternate" type="text/plain" title="LLMs Index" href="/llms.txt" />
+    <link rel="alternate" type="text/plain" title="LLMs Full Documentation" href="/llms-full.txt" />
+
+    <title>Dev-Blueprint — Universal Folder Structures, Cursor Prompts &amp; Tech Stack Knowledge</title>
+    <meta
+      name="description"
+      content="Production-ready universal folder structures, React & Next.js shadcn/ui landing page architectures, copyable Cursor AI prompts, and deep stack guides for React, Next.js, Express.js, FastAPI, Laravel, Spring Boot, and Flutter. Developed by Digi Ritual."
+    />
+    <meta
+      name="keywords"
+      content="Cursor AI prompts, React folder structure, Next.js App Router structure, shadcn/ui landing page structure, Express.js 3-layer architecture, FastAPI folder structure, Laravel service architecture, Spring Boot package structure, Flutter clean architecture, Dev-Blueprint, Digi Ritual"
+    />
+    <meta name="author" content="Digi Ritual" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dev-Blueprint" />
+    <meta
+      property="og:title"
+      content="Dev-Blueprint — Universal Folder Structures & Cursor AI Prompts"
+    />
+    <meta
+      property="og:description"
+      content="Explore production folder structures, shadcn/ui landing page blueprints, ready-to-use Cursor prompts, and deep history guides for React, Next.js, Express, FastAPI, Laravel, Spring Boot, and Flutter."
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Dev-Blueprint — Universal Folder Structures & Cursor AI Prompts"
+    />
+    <meta
+      name="twitter:description"
+      content="Copyable Cursor AI prompts, shadcn/ui landing page structures, and universal folder architectures for 7 modern tech stacks."
+    />
+
+    <!-- Structured Data (JSON-LD) for Search Engines & AI Crawlers -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "#organization",
+            "name": "Digi Ritual"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "#website",
+            "name": "Dev-Blueprint",
+            "description": "Universal production folder structures, React & Next.js shadcn/ui landing page blueprints, ready-to-paste Cursor AI prompts, and deep technical knowledge for React, Next.js, Express.js, FastAPI, Laravel, Spring Boot, and Flutter.",
+            "publisher": { "@id": "#organization" },
+            "inLanguage": "en",
+            "about": [
+              "Cursor AI Prompts",
+              "React Folder Structure",
+              "Next.js App Router Architecture",
+              "shadcn/ui Landing Page Structure",
+              "Express.js 3-Layer Modular Architecture",
+              "FastAPI Modular Architecture",
+              "Laravel Clean Architecture",
+              "Spring Boot Layered Architecture",
+              "Flutter Feature-First Clean Architecture"
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "name": "Supported Tech Stack Blueprints & Cursor Prompts",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "React Universal Folder Structure, shadcn/ui Landing Page & Cursor Prompt",
+                "url": "/react"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Next.js App Router Structure, shadcn/ui Landing Page & Cursor Prompt",
+                "url": "/next"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Express.js 3-Layer Modular Backend Structure & Cursor Prompt",
+                "url": "/express"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "FastAPI Modular Python Backend Structure & Cursor Prompt",
+                "url": "/fastapi"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Laravel Service-Repository Backend Structure & Cursor Prompt",
+                "url": "/laravel"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Spring Boot Layered Java Backend Structure & Cursor Prompt",
+                "url": "/springboot"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Flutter Feature-First Clean Architecture & Cursor Prompt",
+                "url": "/flutter"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How should I prompt Cursor AI to build a React or Next.js landing page with shadcn/ui?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Instruct Cursor to separate pure shadcn/ui components in src/components/ui/, shared Navbar and Footer in src/components/shared/, landing sections (Hero, LogoStrip, Features, Pricing, Testimonials, FAQ, CtaBanner) in src/features/landing/components/, and static data in src/features/landing/data.ts, with a default light theme and dark mode toggle."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the best scalable folder structure for Express.js backends?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Use a 3-layer modular structure inside src/modules/<feature>/ separating routes, Zod/Joi validation, controllers (req/res only), and services (business logic and DB calls), along with config/, middlewares/, utils/, app.js, and server.js."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why did Facebook create React?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Jordan Walke created React at Facebook in 2011 (open-sourced in May 2013) to solve cascading MVC UI bugs and slow DOM updates on Facebook's News Feed and Ads Manager by introducing component-based UI, one-way data flow, and the Virtual DOM."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -1,0 +1,15 @@
+# Dev-Blueprint
+
+> Production-ready universal folder structures, React & Next.js shadcn/ui landing page blueprints, ready-to-use Cursor AI prompts, and deep technical knowledge guides for 7 modern stacks. Developed by Digi Ritual.
+
+## Full AI-Readable Documentation
+- [Complete Plain-Text Reference](/llms-full.txt): All 7 universal folder structures, React & Next.js shadcn/ui landing page trees, and copy-paste Cursor AI prompts in one clean Markdown file.
+
+## Tech Stack Blueprints
+- [React (Frontend Library)](/react): Universal feature-sliced folder structure, shadcn/ui landing page structure, Cursor AI prompt, history, core concepts, and interview Q&A.
+- [Next.js (Fullstack Framework)](/next): App Router universal folder structure, `(marketing)` shadcn/ui landing page structure, Cursor AI prompt, and Server/Client Component guide.
+- [Express.js (Backend Framework)](/express): 3-layer modular architecture (`routes`, `controller`, `service`, `validation`), Cursor AI prompt, middleware guide, and interview Q&A.
+- [FastAPI (Backend Framework)](/fastapi): Modular async Python structure with Pydantic v2 & SQLAlchemy, Cursor AI prompt, and ASGI guide.
+- [Laravel (Backend Framework)](/laravel): Clean MVC + Service/Repository + FormRequest architecture, Cursor AI prompt, and Eloquent best practices.
+- [Spring Boot (Backend Framework)](/springboot): Enterprise Java 21 layered architecture (`controller`, `service`, `repository`, `entity`, `dto`), Cursor AI prompt, and Spring Security guide.
+- [Flutter (Mobile UI Toolkit)](/flutter): Feature-first Clean Architecture (`data`, `domain`, `presentation`), Cursor AI prompt, and Impeller/Riverpod guide.
